@@ -1,0 +1,7 @@
+1
+5 7
+XXXXXXX
+XXT  XX
+XXX X X
+X  S  X
+XXXXXXX
